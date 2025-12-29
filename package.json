@@ -1,7 +1,7 @@
 {
-  "name": "sonner",
+  "name": "@jhubbardsf/sonner",
   "version": "2.0.8",
-  "description": "An opinionated toast component for React.",
+  "description": "An opinionated toast component for React (Fork with logging)",
   "exports": {
     ".": {
       "import": {
@@ -22,6 +22,7 @@
     "dist"
   ],
   "scripts": {
+    "prepare": "npm run build",
     "dev": "bunchee --watch",
     "build": "bunchee && cp src/styles.css dist/styles.css",
     "type-check": "tsc --noEmit",
@@ -42,10 +43,10 @@
   "homepage": "https://sonner.emilkowal.ski/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/emilkowalski/sonner.git"
+    "url": "git+https://github.com/jhubbardsf/sonner.git"
   },
   "bugs": {
-    "url": "https://github.com/emilkowalski/sonner/issues"
+    "url": "https://github.com/jhubbardsf/sonner/issues"
   },
   "devDependencies": {
     "@playwright/test": "^1.49.1",
